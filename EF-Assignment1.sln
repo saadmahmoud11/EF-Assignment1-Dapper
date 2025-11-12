@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EF-Assignment1-Dapper", "EF-Assignment1\EF-Assignment1-Dapper.csproj", "{7507747F-EA1D-41DD-BEEB-7CD0AEA2EE7E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7507747F-EA1D-41DD-BEEB-7CD0AEA2EE7E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7507747F-EA1D-41DD-BEEB-7CD0AEA2EE7E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7507747F-EA1D-41DD-BEEB-7CD0AEA2EE7E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7507747F-EA1D-41DD-BEEB-7CD0AEA2EE7E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D1159C57-8C61-474C-8492-0D28A314A235}
+	EndGlobalSection
+EndGlobal
